@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aafrii's Flower & Bokeh Shop</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&family=Pinyon+Script&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ── LOADING SCREEN ── -->
+  <div id="loader">
+    <div class="loader-inner">
+      <div class="petal-spin">✿</div>
+      <p>Aafrii's</p>
+    </div>
+  </div>
+
+  <!-- ── NAVBAR ── -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="logo" data-scroll>
+        <span class="logo-script">Aafrii's</span>
+        <span class="logo-sub">Flower &amp; Bokeh Shop</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" data-scroll class="nav-link active">Home</a></li>
+        <li><a href="#products" data-scroll class="nav-link">Products</a></li>
+        <li><a href="#about" data-scroll class="nav-link">About Us</a></li>
+        <li><a href="#contact" data-scroll class="nav-link">Contact</a></li>
+        <li>
+          <a href="#" class="nav-cart" id="cartBtn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+            <span class="cart-count" id="cartCount">0</span>
+          </a>
+        </li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ── HERO ── -->
+  <section id="home" class="hero">
+    <div class="hero-bg">
+      <div class="bokeh-layer">
+        <span class="bokeh b1"></span><span class="bokeh b2"></span>
+        <span class="bokeh b3"></span><span class="bokeh b4"></span>
+        <span class="bokeh b5"></span><span class="bokeh b6"></span>
+        <span class="bokeh b7"></span><span class="bokeh b8"></span>
+      </div>
+      <!-- SVG floral illustration -->
+      <div class="hero-florals">
+        <svg class="floral-left" viewBox="0 0 300 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <ellipse cx="80" cy="420" rx="60" ry="90" fill="#f9c6d0" opacity=".6" transform="rotate(-20 80 420)"/>
+          <ellipse cx="120" cy="380" rx="50" ry="75" fill="#f4a7b9" opacity=".5" transform="rotate(15 120 380)"/>
+          <ellipse cx="60" cy="340" rx="45" ry="70" fill="#fde8ee" opacity=".7" transform="rotate(-35 60 340)"/>
+          <circle cx="100" cy="390" r="25" fill="#e07a9a" opacity=".4"/>
+          <ellipse cx="200" cy="500" rx="55" ry="85" fill="#d4bfdc" opacity=".5" transform="rotate(10 200 500)"/>
+          <ellipse cx="160" cy="470" rx="40" ry="60" fill="#c9a5d4" opacity=".4" transform="rotate(-15 160 470)"/>
+          <circle cx="180" cy="480" r="20" fill="#b088c0" opacity=".35"/>
+          <path d="M100 600 Q90 450 80 350" stroke="#b5c9a8" stroke-width="3" fill="none" opacity=".6"/>
+          <path d="M80 350 Q50 320 40 280" stroke="#b5c9a8" stroke-width="2.5" fill="none" opacity=".5"/>
+          <ellipse cx="45" cy="265" rx="30" ry="20" fill="#b5c9a8" opacity=".5" transform="rotate(-40 45 265)"/>
+          <ellipse cx="35" cy="285" rx="25" ry="18" fill="#c8d9be" opacity=".4" transform="rotate(20 35 285)"/>
+          <path d="M160 600 Q170 520 180 480" stroke="#b5c9a8" stroke-width="2.5" fill="none" opacity=".5"/>
+        </svg>
+        <svg class="floral-right" viewBox="0 0 300 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <ellipse cx="220" cy="400" rx="60" ry="90" fill="#f9c6d0" opacity=".6" transform="rotate(20 220 400)"/>
+          <ellipse cx="180" cy="360" rx="50" ry="75" fill="#f4a7b9" opacity=".5" transform="rotate(-15 180 360)"/>
+          <ellipse cx="240" cy="320" rx="45" ry="70" fill="#fde8ee" opacity=".7" transform="rotate(35 240 320)"/>
+          <circle cx="200" cy="370" r="25" fill="#e07a9a" opacity=".4"/>
+          <ellipse cx="100" cy="480" rx="55" ry="85" fill="#d4bfdc" opacity=".5" transform="rotate(-10 100 480)"/>
+          <ellipse cx="140" cy="450" rx="40" ry="60" fill="#c9a5d4" opacity=".4" transform="rotate(15 140 450)"/>
+          <circle cx="120" cy="460" r="20" fill="#b088c0" opacity=".35"/>
+          <path d="M200 600 Q210 450 220 350" stroke="#b5c9a8" stroke-width="3" fill="none" opacity=".6"/>
+          <path d="M220 350 Q250 320 260 280" stroke="#b5c9a8" stroke-width="2.5" fill="none" opacity=".5"/>
+          <ellipse cx="255" cy="265" rx="30" ry="20" fill="#b5c9a8" opacity=".5" transform="rotate(40 255 265)"/>
+          <ellipse cx="265" cy="285" rx="25" ry="18" fill="#c8d9be" opacity=".4" transform="rotate(-20 265 285)"/>
+        </svg>
+      </div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Welcome to Aafrii's</p>
+      <h1 class="hero-title">Blooming Happiness<br/><em>in Every Petal</em></h1>
+      <p class="hero-desc">Handcrafted bouquets, premium bokeh arrangements, and floral gifts curated with love for life's most precious moments.</p>
+      <div class="hero-actions">
+        <a href="#products" data-scroll class="btn btn-primary">Shop Now</a>
+        <a href="#about" data-scroll class="btn btn-ghost">Our Story</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><strong>2,400+</strong><span>Happy Customers</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><strong>150+</strong><span>Floral Varieties</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><strong>8 Years</strong><span>Of Blooming</span></div>
+      </div>
+    </div>
+    <div class="scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ── MARQUEE ── -->
+  <div class="marquee-wrap">
+    <div class="marquee-track">
+      <span>✿ Roses &amp; Romance</span><span>❀ Premium Bouquets</span><span>✾ Wedding Florals</span><span>✿ Same-Day Delivery</span><span>❀ Bokeh Artistry</span><span>✾ Seasonal Blooms</span>
+      <span>✿ Roses &amp; Romance</span><span>❀ Premium Bouquets</span><span>✾ Wedding Florals</span><span>✿ Same-Day Delivery</span><span>❀ Bokeh Artistry</span><span>✾ Seasonal Blooms</span>
+    </div>
+  </div>
+
+  <!-- ── PRODUCTS ── -->
+  <section id="products" class="section products-section">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Our Collection</p>
+        <h2 class="section-title">Fresh From the Garden</h2>
+        <p class="section-desc">Every stem selected with care. Every arrangement made with love.</p>
+      </div>
+
+      <!-- Category Filters -->
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">All Blooms</button>
+        <button class="filter-btn" data-filter="roses">Roses</button>
+        <button class="filter-btn" data-filter="bouquets">Bouquets</button>
+        <button class="filter-btn" data-filter="wedding">Wedding</button>
+        <button class="filter-btn" data-filter="gifts">Gifts</button>
+      </div>
+
+      <!-- Product Grid -->
+      <div class="products-grid" id="productsGrid">
+
+        <!-- Card 1 -->
+        <div class="product-card" data-category="roses">
+          <div class="card-image-wrap">
+            <div class="offer-badge">20% OFF</div>
+            <div class="card-img" style="background: linear-gradient(135deg,#fce4ec,#f8bbd9,#f48fb1); position:relative;">
+              <img src="Crimson Love Roses.jpg" alt="Crimson Love Roses" />
+            </div>
+            <div class="card-overlay">
+              <button class="quick-view-btn">Quick View</button>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-meta">
+              <span class="card-category">Roses</span>
+              <div class="card-rating">★★★★★ <span>(48)</span></div>
+            </div>
+            <h3 class="card-title">Crimson Love Roses</h3>
+            <p class="card-desc">12 long-stemmed crimson roses wrapped in silk ribbon. Perfect for anniversaries and declarations of love.</p>
+            <div class="card-price-row">
+              <div class="prices">
+                <span class="price-original">₹1,499</span>
+                <span class="price-sale">₹1,199</span>
+              </div>
+            </div>
+            <div class="card-actions">
+              <button class="btn-cart" onclick="addToCart('Crimson Love Roses', 1199)">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+                Add to Cart
+              </button>
+              <button class="btn-order" onclick="orderNow('Crimson Love Roses')">Order Now</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="product-card" data-category="bouquets">
+          <div class="card-image-wrap">
+            <div class="offer-badge">15% OFF</div>
+            <div class="card-img" style="background: linear-gradient(135deg,#f3e5f5,#e1bee7,#ce93d8);">
+              <img src="Lavender Dream Bouquet.jpg" alt="Lavender Dream Bouquet" />
+            </div>
+            <div class="card-overlay">
+              <button class="quick-view-btn">Quick View</button>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-meta">
+              <span class="card-category">Bouquets</span>
+              <div class="card-rating">★★★★★ <span>(62)</span></div>
+            </div>
+            <h3 class="card-title">Lavender Dream Bouquet</h3>
+            <p class="card-desc">Mixed purple blooms with eucalyptus sprigs. A dreamy arrangement to brighten any space or occasion.</p>
+            <div class="card-price-row">
+              <div class="prices">
+                <span class="price-original">₹2,200</span>
+                <span class="price-sale">₹1,870</span>
+              </div>
+            </div>
+            <div class="card-actions">
+              <button class="btn-cart" onclick="addToCart('Lavender Dream Bouquet', 1870)">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+                Add to Cart
+              </button>
+              <button class="btn-order" onclick="orderNow('Lavender Dream Bouquet')">Order Now</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="product-card" data-category="wedding">
+          <div class="card-image-wrap">
+            <div class="offer-badge new-badge">New</div>
+            <div class="card-img" style="background: linear-gradient(135deg,#fff8e1,#ffecb3,#ffe082);">
+              <img src="Ivory Bridal Bouquet.jpg" alt="Ivory Bridal Bouquet" />
+            </div>
+            <div class="card-overlay">
+              <button class="quick-view-btn">Quick View</button>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-meta">
+              <span class="card-category">Wedding</span>
+              <div class="card-rating">★★★★★ <span>(91)</span></div>
+            </div>
+            <h3 class="card-title">Ivory Bridal Bouquet</h3>
+            <p class="card-desc">Elegant ivory blooms with golden accents — the perfect companion for your walk down the aisle.</p>
+            <div class="card-price-row">
+              <div class="prices">
+                <span class="price-sale" style="font-size:1.4rem;">₹3,500</span>
+              </div>
+            </div>
+            <div class="card-actions">
+              <button class="btn-cart" onclick="addToCart('Ivory Bridal Bouquet', 3500)">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+                Add to Cart
+              </button>
+              <button class="btn-order" onclick="orderNow('Ivory Bridal Bouquet')">Order Now</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="product-card" data-category="gifts">
+          <div class="card-image-wrap">
+            <div class="offer-badge">25% OFF</div>
+            <div class="card-img" style="background: linear-gradient(135deg,#e8f5e9,#c8e6c9,#a5d6a7);">
+              <img src="Blossom Gift Hamper.jpg" alt="Blossom Gift Hamper" />
+            </div>
+            <div class="card-overlay">
+              <button class="quick-view-btn">Quick View</button>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-meta">
+              <span class="card-category">Gifts</span>
+              <div class="card-rating">★★★★☆ <span>(37)</span></div>
+            </div>
+            <h3 class="card-title">Blossom Gift Hamper</h3>
+            <p class="card-desc">A curated gift hamper with fresh flowers, scented candles, and artisan chocolates. Perfect for every occasion.</p>
+            <div class="card-price-row">
+              <div class="prices">
+                <span class="price-original">₹2,800</span>
+                <span class="price-sale">₹2,100</span>
+              </div>
+            </div>
+            <div class="card-actions">
+              <button class="btn-cart" onclick="addToCart('Blossom Gift Hamper', 2100)">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+                Add to Cart
+              </button>
+              <button class="btn-order" onclick="orderNow('Blossom Gift Hamper')">Order Now</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="product-card" data-category="roses">
+          <div class="card-image-wrap">
+            <div class="offer-badge">10% OFF</div>
+            <div class="card-img" style="background: linear-gradient(135deg,#fff3e0,#ffe0b2,#ffcc80);">
+              <img src="Sunset Orange Roses.jpg" alt="Sunset Orange Roses" />
+            </div>
+            <div class="card-overlay">
+              <button class="quick-view-btn">Quick View</button>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-meta">
+              <span class="card-category">Roses</span>
+              <div class="card-rating">★★★★★ <span>(55)</span></div>
+            </div>
+            <h3 class="card-title">Sunset Orange Roses</h3>
+            <p class="card-desc">Vibrant orange roses capturing the warmth of a golden sunset. Ideal for celebrations and warm wishes.</p>
+            <div class="card-price-row">
+              <div class="prices">
+                <span class="price-original">₹1,350</span>
+                <span class="price-sale">₹1,215</span>
+              </div>
+            </div>
+            <div class="card-actions">
+              <button class="btn-cart" onclick="addToCart('Sunset Orange Roses', 1215)">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+                Add to Cart
+              </button>
+              <button class="btn-order" onclick="orderNow('Sunset Orange Roses')">Order Now</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="product-card" data-category="bouquets">
+          <div class="card-image-wrap">
+            <div class="offer-badge">30% OFF</div>
+            <div class="card-img" style="background: linear-gradient(135deg,#e3f2fd,#bbdefb,#90caf9);">
+              <img src="White Daisy Cloud.jpg" alt="White Daisy Cloud" />
+            </div>
+            <div class="card-overlay">
+              <button class="quick-view-btn">Quick View</button>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-meta">
+              <span class="card-category">Bouquets</span>
+              <div class="card-rating">★★★★★ <span>(79)</span></div>
+            </div>
+            <h3 class="card-title">White Daisy Cloud</h3>
+            <p class="card-desc">A soft, ethereal arrangement of white daisies and baby's breath. Pure, timeless, and utterly beautiful.</p>
+            <div class="card-price-row">
+              <div class="prices">
+                <span class="price-original">₹1,800</span>
+                <span class="price-sale">₹1,260</span>
+              </div>
+            </div>
+            <div class="card-actions">
+              <button class="btn-cart" onclick="addToCart('White Daisy Cloud', 1260)">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+                Add to Cart
+              </button>
+              <button class="btn-order" onclick="orderNow('White Daisy Cloud')">Order Now</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 7 -->
+        <div class="product-card" data-category="wedding">
+          <div class="card-image-wrap">
+            <div class="offer-badge">18% OFF</div>
+            <div class="card-img" style="background: linear-gradient(135deg,#fce4ec,#f8bbd9,#f48fb1);">
+              <img src="Rose Arch Garland.jpg" alt="Rose Arch Garland" />
+            </div>
+            <div class="card-overlay">
+              <button class="quick-view-btn">Quick View</button>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-meta">
+              <span class="card-category">Wedding</span>
+              <div class="card-rating">★★★★★ <span>(103)</span></div>
+            </div>
+            <h3 class="card-title">Rose Arch Garland</h3>
+            <p class="card-desc">A lush floral garland arch adorned with premium roses and greenery. Transform your venue into paradise.</p>
+            <div class="card-price-row">
+              <div class="prices">
+                <span class="price-original">₹8,500</span>
+                <span class="price-sale">₹6,970</span>
+              </div>
+            </div>
+            <div class="card-actions">
+              <button class="btn-cart" onclick="addToCart('Rose Arch Garland', 6970)">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+                Add to Cart
+              </button>
+              <button class="btn-order" onclick="orderNow('Rose Arch Garland')">Order Now</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 8 -->
+        <div class="product-card" data-category="gifts">
+          <div class="card-image-wrap">
+            <div class="offer-badge new-badge">Bestseller</div>
+            <div class="card-img" style="background: linear-gradient(135deg,#fdf6f0,#f9e4d4,#f5cba7);">
+              <img src="Ceramic Vase Arrangement.png" alt="Ceramic Vase Arrangement" />
+            </div>
+            <div class="card-overlay">
+              <button class="quick-view-btn">Quick View</button>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-meta">
+              <span class="card-category">Gifts</span>
+              <div class="card-rating">★★★★★ <span>(88)</span></div>
+            </div>
+            <h3 class="card-title">Ceramic Vase Arrangement</h3>
+            <p class="card-desc">Mixed seasonal blooms in a handcrafted ceramic vase. A lasting gift that keeps blooming with joy.</p>
+            <div class="card-price-row">
+              <div class="prices">
+                <span class="price-sale" style="font-size:1.4rem;">₹2,950</span>
+              </div>
+            </div>
+            <div class="card-actions">
+              <button class="btn-cart" onclick="addToCart('Ceramic Vase Arrangement', 2950)">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+                Add to Cart
+              </button>
+              <button class="btn-order" onclick="orderNow('Ceramic Vase Arrangement')">Order Now</button>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /products-grid -->
+    </div>
+  </section>
+
+  <!-- ── TESTIMONIALS ── -->
+  <section class="section testimonials-section">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Loved By Many</p>
+        <h2 class="section-title">What Our Customers Say</h2>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="t-stars">★★★★★</div>
+          <p class="t-text">"The roses were absolutely stunning — fresh, fragrant, and beautifully wrapped. My wife was in tears (happy ones!). Will definitely order again."</p>
+          <div class="t-author">
+            <div class="t-avatar" style="background:#f48fb1;">R</div>
+            <div>
+              <strong>Rajan Mehta</strong>
+              <span>Anniversary Order</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card featured-testimonial">
+          <div class="t-stars">★★★★★</div>
+          <p class="t-text">"Aafrii's decorated our entire wedding venue. The floral arch was a dream come true! Every guest complimented the arrangements. Pure magic."</p>
+          <div class="t-author">
+            <div class="t-avatar" style="background:#ce93d8;">P</div>
+            <div>
+              <strong>Priya Krishnamurthy</strong>
+              <span>Wedding Decoration</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="t-stars">★★★★★</div>
+          <p class="t-text">"The gift hamper I ordered for my mother's birthday was thoughtfully curated and beautifully presented. She absolutely loved it!"</p>
+          <div class="t-author">
+            <div class="t-avatar" style="background:#a5d6a7;">S</div>
+            <div>
+              <strong>Suresh Balakumar</strong>
+              <span>Birthday Gift</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── ABOUT ── -->
+  <section id="about" class="section about-section">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-visual">
+          <div class="about-img-main">
+            <img src="ourstory.jpeg" alt="Our Story" />
+          </div>
+          <div class="about-img-accent">
+            <img src="ourstory-sub.jpeg" alt="Our Story Accent" />
+          </div>
+        </div>
+        <div class="about-content">
+          <p class="section-eyebrow">Our Story</p>
+          <h2 class="section-title" style="text-align:left;">Rooted in Passion,<br/><em>Blooming with Purpose</em></h2>
+          <p class="about-text">Founded in 2016 by Aafrii, our shop began as a humble passion project — arranging flowers for neighbors and friends. Word spread, and soon Aafrii's Flower & Bokeh Shop became the region's most beloved floral destination.</p>
+          <p class="about-text">We believe flowers are not just decorations; they are emotions made tangible. Every petal we handle carries a story, and every arrangement we create is a chapter in that story.</p>
+          <div class="about-pillars">
+            <div class="pillar">
+              <div class="pillar-icon">✿</div>
+              <div>
+                <strong>Our Mission</strong>
+                <p>To bring natural beauty and heartfelt emotion into every moment through the art of floristry.</p>
+              </div>
+            </div>
+            <div class="pillar">
+              <div class="pillar-icon">❀</div>
+              <div>
+                <strong>Our Vision</strong>
+                <p>To be the most trusted and beloved floral brand in South India, one bloom at a time.</p>
+              </div>
+            </div>
+          </div>
+          <a href="#contact" data-scroll class="btn btn-primary" style="margin-top:2rem;">Get In Touch</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CONTACT ── -->
+  <section id="contact" class="section contact-section">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Reach Out</p>
+        <h2 class="section-title">Let's Talk Flowers</h2>
+        <p class="section-desc">Have a question, a custom order, or just want to say hello? We'd love to hear from you.</p>
+      </div>
+      <div class="contact-grid">
+        <!-- Form -->
+        <div class="contact-form-wrap">
+          <form class="contact-form" id="contactForm">
+            <div class="form-group">
+              <label>Your Name</label>
+              <input type="text" placeholder="e.g. Priya" required />
+            </div>
+            <div class="form-group">
+              <label>Email Address</label>
+              <input type="email" placeholder="hello@example.com" required />
+            </div>
+            <div class="form-group">
+              <label>Message</label>
+              <textarea rows="5" placeholder="Tell us about your floral needs…" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width:100%;">Send Message ✉</button>
+            <div class="form-success" id="formSuccess">Thank you! We'll get back to you within 24 hours. 🌸</div>
+          </form>
+        </div>
+        <!-- Info -->
+        <div class="contact-info">
+          <div class="info-card">
+            <div class="info-icon">📍</div>
+            <div>
+              <strong>Visit Us</strong>
+              <p>New Bus Stand,Tirupur<br/>Tamil Nadu – 641602</p>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="info-icon">📞</div>
+            <div>
+              <strong>Call Us</strong>
+              <p>+91 98765 43210<br/>Mon–Sun: 8 AM – 11 PM</p>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="info-icon">✉</div>
+            <div>
+              <strong>Email Us</strong>
+              <p>enquiry@aafriis.com<br/>orders@aafriis.com</p>
+            </div>
+          </div>
+          <!-- Map placeholder -->
+          <div class="map-placeholder">
+            <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+              <rect width="100" height="100" fill="#fce4ec"/>
+              <circle cx="50" cy="42" r="14" fill="#e91e63" opacity=".8"/>
+              <path d="M50 56 Q38 70 35 85" stroke="#e91e63" stroke-width="2" fill="none" opacity=".6"/>
+              <path d="M50 56 Q62 70 65 85" stroke="#e91e63" stroke-width="2" fill="none" opacity=".6"/>
+              <circle cx="50" cy="42" r="5" fill="white"/>
+              <text x="50" y="97" text-anchor="middle" font-size="7" fill="#c2185b" font-family="serif">Karur, Tamil Nadu</text>
+            </svg>
+            <span>View on Map →</span>
+          </div>
+          <!-- Social -->
+          <div class="social-row">
+            <a href="#" class="social-link" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="20" height="20"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="20" height="20"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="WhatsApp">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="20" height="20"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Pinterest">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="20" height="20"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.236 2.636 7.855 6.356 9.312-.088-.791-.167-2.005.035-2.868.181-.78 1.172-4.97 1.172-4.97s-.299-.598-.299-1.482c0-1.388.806-2.428 1.808-2.428.852 0 1.265.64 1.265 1.408 0 .858-.546 2.141-.828 3.329-.236.995.499 1.806 1.476 1.806 1.771 0 3.135-1.866 3.135-4.56 0-2.385-1.715-4.052-4.163-4.052-2.836 0-4.5 2.127-4.5 4.326 0 .856.33 1.775.741 2.276a.3.3 0 0 1 .069.284c-.076.315-.245.995-.278 1.134-.044.183-.146.222-.337.134-1.249-.582-2.03-2.407-2.03-3.874 0-3.154 2.292-6.052 6.608-6.052 3.469 0 6.165 2.473 6.165 5.776 0 3.447-2.173 6.22-5.19 6.22-1.013 0-1.967-.527-2.292-1.148l-.623 2.378c-.226.869-.835 1.958-1.244 2.621.937.29 1.931.446 2.962.446 5.523 0 10-4.477 10-10S17.523 2 12 2z"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer class="footer">
+    <div class="footer-florals">
+      <svg viewBox="0 0 1200 120" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0,60 C200,0 400,120 600,60 C800,0 1000,120 1200,60 L1200,120 L0,120 Z" fill="#1a0a0d"/>
+      </svg>
+    </div>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="logo-script" style="font-size:2rem;color:#f9a8c9;">Aafrii's</span>
+        <p>Blooming happiness in every petal.<br/>Tirupur, Tamil Nadu.</p>
+        <div class="social-row" style="margin-top:1rem;">
+          <a href="#" class="social-link" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="18" height="18"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+          <a href="#" class="social-link" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="18" height="18"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+          <a href="#" class="social-link" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="18" height="18"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home" data-scroll>Home</a></li>
+          <li><a href="#products" data-scroll>Products</a></li>
+          <li><a href="#about" data-scroll>About Us</a></li>
+          <li><a href="#contact" data-scroll>Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Categories</h4>
+        <ul>
+          <li><a href="#products" data-scroll>Roses</a></li>
+          <li><a href="#products" data-scroll>Bouquets</a></li>
+          <li><a href="#products" data-scroll>Wedding Florals</a></li>
+          <li><a href="#products" data-scroll>Gift Hampers</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Contact</h4>
+        <ul>
+          <li>📍 Tirupur, Tamil Nadu</li>
+          <li>📞 +91 98765 43210</li>
+          <li>✉ enquiry@aafriis.com</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Aafrii's Flower & Bokeh Shop. All rights reserved. Made with 🌸 in Tamil Nadu.</p>
+    </div>
+  </footer>
+
+  <!-- ── CART TOAST ── -->
+  <div class="cart-toast" id="cartToast"></div>
+
+  <!-- ── CART SIDEBAR ── -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-sidebar" id="cartSidebar">
+    <div class="cart-header">
+      <h3>Your Basket</h3>
+      <button class="cart-close" id="cartClose">✕</button>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <div class="cart-empty">🌸 Your basket is empty.<br/>Add some blooms!</div>
+    </div>
+    <div class="cart-footer" id="cartFooter" style="display:none;">
+      <div class="cart-total">Total: <strong id="cartTotal">₹0</strong></div>
+      <button class="btn btn-primary" style="width:100%;margin-top:1rem;" onclick="checkout()">Proceed to Checkout</button>
+    </div>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>
